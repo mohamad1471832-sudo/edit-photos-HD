@@ -1,0 +1,6 @@
+{
+  "name": "وضوح — تحسين الصور",
+  "description": "تطبيق عربي بسيط لتحسين الصور ورفع دقتها 2x و 4x مع مظهر ألوان طبيعي يشبه تصوير iPhone، ومعالجة خاصة على جهازك.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
